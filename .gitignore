@@ -1,0 +1,6 @@
+# Ignore specific files
+Notes.docx
+Prompt_To walkforward.txt
+
+# Ignore the virtual environment folder
+venvdiss/
